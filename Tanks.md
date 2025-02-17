@@ -48,3 +48,7 @@ On Stage 3, the T-90A becomes very aggressive. It will slowly move towards you i
 Cromwell is a British Cruiser type tank, that was used during the World War Two.
 Cromwell unlike other tanks is harmless. It can't hurt you by itself, except for psychological damage. Whenever it gets too close, it will start spinning its turret. This allows it to destroy any light source around the player and takes them from their inventory! When it succesfully destroys or takes a light source, it will emit particles over itself. Also, whenever it does that, it glows. Any light source that it took from player's inventories will be dropped near it. To counter it, all you need to do is simply get on it. When you right click on it, it will dissapear! This tank also has one trick. When it starts spinning, it creates a moment for T-84 to attack. This is teamwork. Cromwell only spawns past midnight.
 ![2025-02-17_23 30 34](https://github.com/user-attachments/assets/80176985-b91e-46c6-ad45-42a84e8e1ed5)
+### T-84
+T-84 OplotM is a modern main battle tank developed in Ukraine.
+T-84, like T-90A, attacks in the same way, by rushing players, but it has one weakness - fear of light. When it touches a bright illuminated block. it will freeze and after a moment dissapear. So it is quite easy to be dealt with, but it doesn't work alone. This tank only spawns when there's Cromwell destroying all the lights. If you deal with Cromwell, then this tank won't bother you.
+![2025-02-17_23 40 19](https://github.com/user-attachments/assets/4146e559-d9b4-4e5d-b8f1-874578b0e185)
