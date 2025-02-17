@@ -18,7 +18,7 @@ On the Stage 1, the T-90A starts rarely spawning. It does nothing, only observes
 ***
 
 ## Stage 2
-Stage 2 is when the real danger arises. While T-90A doesn't attack and just observes, M1A2 and 2A4 don't just sit and wait.
+Stage 2 is when the real danger arises. While T-90A doesn't attack and just observes, slowly getting closer and closer, M1A2 and 2A4 don't just sit and wait.
 ### M1A2
 M1A2 Abrams is an American main battle tank which is utilised by the US marine corps.
 When Stage 2 starts, M1A2 can be seen appearing in the world. It just stands and doesn't move. Whatever you do, do no approach it or look at it! Just leave the M1A2 alone. If you did, then the only thing left for you is to run. It doesn't like chasing a lot, so it will give up after a minute or so.
@@ -41,4 +41,9 @@ Stage 3 starts after few days on Stage 2. This is when you should be worried ver
 M2 Sherman is a World War Two medium tank.
 Whenever it appears, you will definetly know it, as it immediatly starts shooting at you from the distance. Sherman acts like artillery. It shoots small high explosive projectiles towards your location. Those usually miss but may hit at one moment. Sherman only has 10 shells, after that it dissapears. However, unlike any other tanks, this one in particular is not bothered by the daylight. To counter it you have two options: 1. Wait till it runs out of ammunition; 2. Approach it: whenever you get too close it stops shooting, and if you approach too close it runs away!
 ![2025-02-17_23 13 34](https://github.com/user-attachments/assets/2242df43-ca4f-44e4-86e4-8a5435de1932)
+### T-90A
+On Stage 3, the T-90A becomes very aggressive. It will slowly move towards you if not observed, and if it gets too close it attacks. If you stare at it, it dissapears as well, and this time you have to do it! When the time is past midnight, the T-90A can become aggressive even if you don't approach it. When it appears, it starts a countdown that can be random! If that countdown reaches a specific number, the T-90A becomes aggressive, seeing that you just don't pay attention. Whenever you look at it though, the countdown resets, so this is the only way to prevent the aggression! During the aggression there's no way to counter it, only the daylight will help...
+![2025-02-17_23 22 53](https://github.com/user-attachments/assets/283b40d7-1642-41ff-a566-642414d7fff4)
+
+
 
