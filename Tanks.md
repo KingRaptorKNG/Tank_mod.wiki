@@ -64,3 +64,9 @@ Gepard acts very similiar to KV-2, but instead of waiting for players to look at
 Strv103 is a Swedish tank destroyer. It has strange looks but it offers a punch!
 Strv103 can rarely appear, but when it does, it is vey bad. This tank can shoot, and it shoots armor piercing projectiles, which can go through blocks. While it shoots, it remains fully invisible, hidden by its small size, unless players get too close to it, then it appears! To make it run away, all you need to do is slowly approach it between its shots, and then touch it. The projectiles it shoot deal insane amount of damage. When a projectile hits the block, it will go through it and explode near players, dealing not a lot of damage. You should avoid running, as it is very accurate and standing in the open when there's the Strv103 around! This tank also can be a danger during the day!
 ![2025-02-18_00 04 04_2](https://github.com/user-attachments/assets/b2eba444-52d6-43b1-94f1-4236f09c1a2e)
+# Friendly tanks
+There are only two friendly tanks, both of them are of the same model, just different specifications!
+## L3/33
+L3/33 is an italian tankette. It is very small. Armed with 30mm gun, it does pack a punch. They can be found rarely roaming the world. To tame them, use the Oil cookie on them. When tamed, it won't follow its owner but will protect him. If you right click on the L3/33, you'll see a green particle above it, that means it's sitting. Can be leashed.
+## L3/33 Flame
+L3/33 is an italian tankette. It is very small. Armed with a flamethrower it is not an easy target. They can only be spawned after Aggravated soul purification with 10% chance. To tame them, use the Oil cookie on them. When tamed, it won't follow its owner but will protect him. If you right click on the L3/33, you'll see a green particle above it, that means it's sitting. Their flamegun can cause devastating damage to everything around, be carefull! Can be leashed.
