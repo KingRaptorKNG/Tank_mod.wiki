@@ -54,5 +54,9 @@ T-84, like T-90A, attacks in the same way, by rushing players, but it has one we
 ![2025-02-17_23 40 19](https://github.com/user-attachments/assets/4146e559-d9b4-4e5d-b8f1-874578b0e185)
 ### KV-2
 KV-2 is a Soviet World War Two Heavy tank, that is easily identifiable by its appearance.
-KV-2 is very unique in the way it attacks. When you see lights suddenly flickering, that means the KV-2 might have spawned. You should carefully look around to spot it. If you can't, then it will periodically glow through blocks. When it appears, all you have to do is just look at it. If you don't, then after some time it will rush towards the players, shooting with its main cannon and a machine gun. Don't underestimate its gun. After some time, it will eventually dissapears.
+KV-2 is very unique in the way it attacks. When you see lights suddenly flickering, that means the KV-2 might have spawned. You should carefully look around to spot it. If you can't, then it will periodically glow through blocks. When it appears, all you have to do is just look at it. If you don't, then after some time it will rush towards the players, shooting with its main cannon and a machine gun. Don't underestimate its gun. After some time, it will eventually dissapear.
 ![image](https://github.com/user-attachments/assets/a899d0e0-f47e-48e3-a250-3e9e21aa0e48)
+### Gepard
+Gepard is a German anti-air vehicle.
+Gepard acts very similiar to KV-2, but instead of waiting for players to look at it, it searches for them, with its radar. After the lights flicker, you have to identify whenever there's a Gepard around. If that's true, you have to hide under a roof and stay away from windows! And don't ever look at it! It will fire a barrage of bullets if angry!
+![2025-02-17_23 54 47](https://github.com/user-attachments/assets/c946be66-2721-4489-a256-b8338da97c3c)
