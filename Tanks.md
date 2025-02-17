@@ -11,3 +11,5 @@ As you start your new world, you will see no changes at all. That's because upon
 Stage 1 is safe as Stage 0. Not because there's no entities hunting you, instead, it's observing you. Don't get scared and just stare at it until it leaves! And that entity is T-90A!
 ### T-90A
 On the Stage 1, the T-90A starts rarely spawning. It does nothing, only observes and breaks blocks where it passes. If you dare to approach it, nothing will happen. It will just flee. You still have some time before it starts the hunt, so use it wisely!
+
+![2025-02-17_20 55 51](https://github.com/user-attachments/assets/b8ce2464-1f00-4266-8afd-ebd4075b44fb)
