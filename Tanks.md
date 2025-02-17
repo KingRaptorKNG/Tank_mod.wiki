@@ -44,6 +44,7 @@ Whenever it appears, you will definetly know it, as it immediatly starts shootin
 ### T-90A
 On Stage 3, the T-90A becomes very aggressive. It will slowly move towards you if not observed, and if it gets too close it attacks. If you stare at it, it dissapears as well, and this time you have to do it! When the time is past midnight, the T-90A can become aggressive even if you don't approach it. When it appears, it starts a countdown that can be random! If that countdown reaches a specific number, the T-90A becomes aggressive, seeing that you just don't pay attention. Whenever you look at it though, the countdown resets, so this is the only way to prevent the aggression! During the aggression there's no way to counter it, only the daylight will help...
 ![2025-02-17_23 22 53](https://github.com/user-attachments/assets/283b40d7-1642-41ff-a566-642414d7fff4)
-
-
-
+### Cromwell
+Cromwell is a British Cruiser type tank, that was used during the World War Two.
+Cromwell unlike other tanks is harmless. It can't hurt you by itself, except for psychological damage. Whenever it gets too close, it will start spinning its turret. This allows it to destroy any light source around the player and takes them from their inventory! When it succesfully destroys or takes a light source, it will emit particles over itself. Also, whenever it does that, it glows. Any light source that it took from player's inventories will be dropped near it. To counter it, all you need to do is simply get on it. When you right click on it, it will dissapear! Cromwell only spawns past midnight.
+![2025-02-17_23 30 34](https://github.com/user-attachments/assets/80176985-b91e-46c6-ad45-42a84e8e1ed5)
