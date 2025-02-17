@@ -27,3 +27,9 @@ Abrams idle
 ![2025-02-17_22 55 01](https://github.com/user-attachments/assets/a12438c2-292d-4630-b29d-3803d484e604)
 Abrams spotted
 ![2025-02-17_22 55 04](https://github.com/user-attachments/assets/14c2c9f2-4451-44e4-bda1-de3bab62625c)
+### 2A4
+Leopard 2A4 is an old model of German made Leopard tank.
+As its name suggests, Leopard uses ambush tactics. Whenever you are not looking, it will sneak up on you, and if too close it starts the attack. It is very hard to outrun but standing still might help. It doesn't like chasing a lot too, so you might have a chance to escape if you run for too long. Beware to keep your distance!
+![2025-02-17_22 58 44](https://github.com/user-attachments/assets/f11f7470-1e47-475b-9331-48fc054eaa8b)
+
+
