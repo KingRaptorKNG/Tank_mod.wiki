@@ -10,6 +10,14 @@ As you start your new world, you will see no changes at all. That's because upon
 ## Stage 1
 Stage 1 is safe as Stage 0. Not because there's no entities hunting you, instead, it's observing you. Don't get scared and just stare at it until it leaves! And that entity is T-90A!
 ### T-90A
+T-90A is a Russian main battle tank that is infamous for its red glowing 'eyes'. Those are not eyes obviously, and instead those are infrared countermeasures to blind incoming anti-tank missiles so they miss their target. Sensors onboard allow the turret to automatically turn to the side where's missile approaching to successfully counter it. While it sounds great, this system is outdated and won't protect the tank against modern missiles.
 On the Stage 1, the T-90A starts rarely spawning. It does nothing, only observes and breaks blocks where it passes. If you dare to approach it, nothing will happen. It will just flee. You still have some time before it starts the hunt, so use it wisely!
 
 ![2025-02-17_20 55 51](https://github.com/user-attachments/assets/b8ce2464-1f00-4266-8afd-ebd4075b44fb)
+
+***
+
+## Stage 2
+Stage 2 is when the real danger arises. While T-90A doesn't attack and just observes, M1A2 and 2A4 don't just sit and wait.
+### M1A2
+M1A2 Abrams
