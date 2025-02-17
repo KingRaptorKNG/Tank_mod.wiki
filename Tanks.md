@@ -60,3 +60,7 @@ KV-2 is very unique in the way it attacks. When you see lights suddenly flickeri
 Gepard is a German anti-air vehicle.
 Gepard acts very similiar to KV-2, but instead of waiting for players to look at it, it searches for them, with its radar. After the lights flicker, you have to identify whenever there's a Gepard around. If that's true, you have to hide under a roof and stay away from windows! And don't ever look at it! It will fire a barrage of bullets if angry!
 ![2025-02-17_23 54 47](https://github.com/user-attachments/assets/c946be66-2721-4489-a256-b8338da97c3c)
+### Strv103
+Strv103 is a Swedish tank destroyer. It has strange looks but it offers a punch!
+Strv103 can rarely appear, but when it does, it is vey bad. This tank can shoot, and it shoots armor piercing projectiles, which can go through blocks. While it shoots, it remains fully invisible, hidden by its small size, unless players get too close to it, then it appears! To make it run away, all you need to do is slowly approach it between its shots, and then touch it. The projectiles it shoot deal insane amount of damage. When a projectile hits the block, it will go through it and explode near players, dealing not a lot of damage. You should avoid running, as it is very accurate and standing in the open when there's the Strv103 around! This tank also can be a danger during the day!
+![2025-02-18_00 04 04_2](https://github.com/user-attachments/assets/b2eba444-52d6-43b1-94f1-4236f09c1a2e)
