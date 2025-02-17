@@ -52,3 +52,7 @@ Cromwell unlike other tanks is harmless. It can't hurt you by itself, except for
 T-84 OplotM is a modern main battle tank developed in Ukraine.
 T-84, like T-90A, attacks in the same way, by rushing players, but it has one weakness - fear of light. When it touches a bright illuminated block. it will freeze and after a moment dissapear. So it is quite easy to be dealt with, but it doesn't work alone. This tank only spawns when there's Cromwell destroying all the lights. If you deal with Cromwell, then this tank won't bother you.
 ![2025-02-17_23 40 19](https://github.com/user-attachments/assets/4146e559-d9b4-4e5d-b8f1-874578b0e185)
+### KV-2
+KV-2 is a Soviet World War Two Heavy tank, that is easily identifiable by its appearance.
+KV-2 is very unique in the way it attacks. When you see lights suddenly flickering, that means the KV-2 might have spawned. You should carefully look around to spot it. If you can't, then it will periodically glow through blocks. When it appears, all you have to do is just look at it. If you don't, then after some time it will rush towards the players, shooting with its main cannon and a machine gun. Don't underestimate its gun. After some time, it will eventually dissapears.
+![image](https://github.com/user-attachments/assets/a899d0e0-f47e-48e3-a250-3e9e21aa0e48)
