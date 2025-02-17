@@ -29,7 +29,16 @@ Abrams spotted
 ![2025-02-17_22 55 04](https://github.com/user-attachments/assets/14c2c9f2-4451-44e4-bda1-de3bab62625c)
 ### 2A4
 Leopard 2A4 is an old model of German made Leopard tank.
-As its name suggests, Leopard uses ambush tactics. Whenever you are not looking, it will sneak up on you, and if too close it starts the attack. It is very hard to outrun but standing still might help. It doesn't like chasing a lot too, so you might have a chance to escape if you run for too long. Beware to keep your distance!
+As its name suggests, Leopard uses ambush tactics. Whenever you are not looking, it will sneak up on you, and if too close it starts the attack. It is very hard to outrun but standing still might help. It doesn't like chasing a lot too, so you might have a chance to escape if you run for too long. To counter it all you need to do is break its element of suprise - just look straight at it! Beware to keep your distance!
 ![2025-02-17_22 58 44](https://github.com/user-attachments/assets/f11f7470-1e47-475b-9331-48fc054eaa8b)
 
+***
+
+
+## Stage 3
+Stage 3 starts after few days on Stage 2. This is when you should be worried very much, as being outside, especially at night is extremely dangerous, even during the light of day it is still quite so!
+### M2
+M2 Sherman is a World War Two medium tank.
+Whenever it appears, you will definetly know it, as it immediatly starts shooting at you from the distance. Sherman acts like artillery. It shoots small high explosive projectiles towards your location. Those usually miss but may hit at one moment. Sherman only has 10 shells, after that it dissapears. However, unlike any other tanks, this one in particular is not bothered by the daylight. To counter it you have two options: 1. Wait till it runs out of ammunition; 2. Approach it: whenever you get too close it stops shooting, and if you approach too close it runs away!
+![2025-02-17_23 13 34](https://github.com/user-attachments/assets/2242df43-ca4f-44e4-86e4-8a5435de1932)
 
