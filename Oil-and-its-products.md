@@ -15,6 +15,6 @@ If you want to store oil in buckets, you can turn bottles of oil into bucketed o
 ![oilbucket](https://github.com/user-attachments/assets/47a915c7-ee94-40d3-9c74-cb425cf1bbd7)
 Yay! You know have some oil! Let's head on to the oil products recipes shall we? There's only one recipe, and you really should craft it! Why? You'll see...
 ## Oil usage
-With oil bottles, you can craft oil cookies to tame L3 tanks!
+With oil bottles, you can craft oil cookies to tame [L3 tanks!](https://github.com/KingRaptorKNG/Tank_mod/wiki/Tanks#friendly-tanks)!
 ![oilcook](https://github.com/user-attachments/assets/fed196c0-67a5-4236-8593-bb63713e51f4)
 More advanced oil recipes are in the page 'The purification'
